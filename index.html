@@ -3,20 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Daksh Patidar, Software Engineer specializing in SAP Integration.">
-  <title>Daksh Patidar | Software Engineer - SAP Integration</title>
+  <meta name="description" content="Portfolio of Daksh Patidar, Software Engineer and SAP Integration Developer specializing in SAP ABAP, SAP BTP, SAP CPI and S/4HANA integration.">
+  <title>Daksh Patidar | Software Engineer &amp; SAP Integration Developer</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Header with a sticky navigation bar -->
+  <!-- Skip link: lets keyboard users jump straight to the content -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ 1. HEADER AND NAVIGATION ============ -->
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="#hero" aria-label="Daksh Patidar, back to top">DP</a>
+      <a class="logo" href="#home" aria-label="Daksh Patidar, back to top">DP<span>.</span></a>
 
       <nav class="main-nav" aria-label="Main navigation">
         <ul class="nav-list">
           <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -24,122 +28,238 @@
     </div>
   </header>
 
-  <main>
+  <main id="main">
 
-    <!-- Hero section -->
-    <section id="hero" class="hero">
+    <!-- ============ 2. HERO SECTION ============ -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
       <div class="container hero-inner">
 
         <div class="hero-text">
-          <p class="eyebrow">Software Engineer &middot; SAP Integration</p>
-          <h1 class="hero-title">Hi, I'm Daksh Patidar.</h1>
-          <p class="hero-intro">
-            I work on SAP integration and enjoy building web applications. I am
-            interested in SAP BTP, web development, JavaScript, and Web3.
+          <span class="badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            Open to Opportunities
+          </span>
+
+          <p class="greeting">Hello, I'm</p>
+          <h1 id="hero-title" class="hero-name">Daksh Patidar</h1>
+          <p class="hero-title">Software Engineer &amp; SAP Integration Developer</p>
+
+          <p class="hero-description">
+            I build scalable applications and reliable enterprise integrations that help
+            business systems talk to each other, from SAP ABAP and RAP services to cloud
+            integration flows on SAP BTP and CPI.
           </p>
 
           <div class="hero-buttons">
             <a class="btn btn-primary" href="#projects">View My Projects</a>
-            <a class="btn btn-outline" href="#contact">Get in Touch</a>
+            <a class="btn btn-outline" href="#contact">Contact Me</a>
           </div>
         </div>
 
-        <div class="hero-image">
-          <img class="profile-img" src="images/profile.png"
-               alt="Illustrated profile picture of Daksh Patidar">
+        <div class="hero-visual">
+          <img class="profile-img" src="images/profile.png" alt="Portrait of Daksh Patidar, Software Engineer">
         </div>
 
       </div>
     </section>
 
-    <!-- About section -->
-    <section id="about" class="section">
+    <!-- ============ 3. ABOUT ME ============ -->
+    <section id="about" class="section" aria-labelledby="about-title">
       <div class="container">
-        <h2 class="section-title">About Me</h2>
-        <p>
-          I am a software engineer specializing in SAP integration. I like connecting
-          business systems so that data moves reliably between them, and I care about
-          writing clear, readable code.
-        </p>
-        <p>
-          At the moment I am learning more about SAP BTP and integration tools, and
-          I am also deepening my knowledge of web development with HTML, CSS, and
-          JavaScript.
-        </p>
+        <header class="section-header">
+          <p class="eyebrow">01. About</p>
+          <h2 id="about-title" class="section-title">About Me</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm a software engineer focused on SAP integration. My work sits where
+              business processes meet technology: designing ABAP and RAP applications,
+              connecting SAP systems through cloud integration, and making sure the data
+              moves correctly between them.
+            </p>
+            <p>
+              I enjoy solving problems that span several systems, and I care about code
+              that other people can read and maintain. Outside of SAP, I spend time on
+              JavaScript, web development, and blockchain and Web3 projects, which keep me
+              curious about new ways to build.
+            </p>
+          </div>
+
+          <ul class="highlight-list">
+            <li class="highlight-item">
+              <h3 class="highlight-title">Software Engineering</h3>
+              <p>Clean, maintainable code and sound design.</p>
+            </li>
+            <li class="highlight-item">
+              <h3 class="highlight-title">SAP Integration</h3>
+              <p>Connecting SAP systems with APIs and cloud flows.</p>
+            </li>
+            <li class="highlight-item">
+              <h3 class="highlight-title">Problem Solving</h3>
+              <p>Breaking complex issues into clear, testable steps.</p>
+            </li>
+            <li class="highlight-item">
+              <h3 class="highlight-title">Continuous Learning</h3>
+              <p>Keeping up with SAP BTP, S/4HANA and modern web tools.</p>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <!-- Projects section -->
-    <section id="projects" class="section section-alt">
+    <!-- ============ 4. TECHNICAL SKILLS ============ -->
+    <section id="skills" class="section section-alt" aria-labelledby="skills-title">
       <div class="container">
-        <h2 class="section-title">Projects</h2>
+        <header class="section-header">
+          <p class="eyebrow">02. Skills</p>
+          <h2 id="skills-title" class="section-title">Technical Skills</h2>
+        </header>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3 class="skill-title">SAP Technologies</h3>
+            <ul class="badge-list">
+              <li class="tag">SAP ABAP</li>
+              <li class="tag">SAP BTP</li>
+              <li class="tag">SAP CPI</li>
+              <li class="tag">SAP S/4HANA</li>
+              <li class="tag">SAP Fiori</li>
+              <li class="tag">RAP</li>
+              <li class="tag">CDS Views</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3 class="skill-title">Programming</h3>
+            <ul class="badge-list">
+              <li class="tag">Java</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag">Python</li>
+              <li class="tag">SQL</li>
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3 class="skill-title">Tools</h3>
+            <ul class="badge-list">
+              <li class="tag">Eclipse ADT</li>
+              <li class="tag">VS Code</li>
+              <li class="tag">Git</li>
+              <li class="tag">GitHub</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. PROJECTS ============ -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">03. Projects</p>
+          <h2 id="projects-title" class="section-title">Selected Projects</h2>
+        </header>
 
         <div class="projects-grid">
 
-          <!-- Project card 1 -->
+          <!-- Project 1: Digital Clock -->
           <article class="project-card">
-            <span class="project-number" aria-hidden="true">01</span>
-            <h3 class="project-title">SAP Integration Notes</h3>
+            <h3 class="project-title">Digital Clock</h3>
             <p class="project-desc">
-              A collection of beginner-friendly notes and examples about SAP integration
-              and SAP Integration Suite.
+              A modern digital clock web application with real-time updates, multiple time formats, and a clean UI.
             </p>
-            <a class="project-link" href="#">View project<span class="sr-only"> SAP Integration Notes</span></a>
+            <ul class="badge-list" aria-label="Technologies used">
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/dakshpatidar09/Digital-Clock" class="project-link" target="_blank" rel="noopener noreferrer">GitHub Repository<span class="sr-only"> for Digital Clock project</span></a>
+            </div>
           </article>
 
-          <!-- Project card 2 -->
+          <!-- Project 2: Daksh Project 1 -->
           <article class="project-card">
-            <span class="project-number" aria-hidden="true">02</span>
-            <h3 class="project-title">Online Quiz System</h3>
+            <h3 class="project-title">Daksh Project 1</h3>
             <p class="project-desc">
-              A web application concept for timed multiple-choice quizzes, score tracking,
-              and a simple administration workflow.
+              A web development project showcasing frontend development skills with interactive features.
             </p>
-            <a class="project-link" href="#">View project<span class="sr-only"> Online Quiz System</span></a>
-          </article>
-
-          <!-- Project card 3 -->
-          <article class="project-card">
-            <span class="project-number" aria-hidden="true">03</span>
-            <h3 class="project-title">Personal Portfolio Website</h3>
-            <p class="project-desc">
-              A responsive personal portfolio built using semantic HTML and CSS.
-            </p>
-            <a class="project-link" href="#">View project<span class="sr-only"> Personal Portfolio Website</span></a>
+            <ul class="badge-list" aria-label="Technologies used">
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/dakshpatidar09/Daksh-project1" class="project-link" target="_blank" rel="noopener noreferrer">GitHub Repository<span class="sr-only"> for Daksh Project 1</span></a>
+            </div>
           </article>
 
         </div>
       </div>
     </section>
 
-    <!-- Contact section -->
-    <section id="contact" class="section">
-      <div class="container contact-inner">
-        <h2 class="section-title">Have a project in mind?</h2>
-        <p class="contact-intro">
-          I would love to hear from you. Send me an email and I will get back to you.
-        </p>
+    <!-- ============ 6. CONTACT ============ -->
+    <section id="contact" class="section section-alt" aria-labelledby="contact-title">
+      <div class="container contact-grid">
 
-        <div class="contact-actions">
-          <!-- Replace the placeholder address with your real email -->
-          <a class="btn btn-primary" href="mailto:your.email@example.com">Email Me</a>
+        <div class="contact-info">
+          <header class="section-header">
+            <p class="eyebrow">04. Contact</p>
+            <h2 id="contact-title" class="section-title">Let's Connect</h2>
+          </header>
+          <p class="contact-intro">
+            I'm open to new roles, integration projects, and interesting collaborations.
+            Send me a message and I'll get back to you.
+          </p>
+
+          <ul class="contact-links">
+            <!-- Replace the placeholder email address with your real one in both places below -->
+            <li><a href="mailto:dakshpatidar48@gmail.com">dakshpatidar48@gmail.com</a></li>
+            <li><a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a></li>
+          </ul>
         </div>
 
-        <ul class="social-links">
-          <!-- Replace each # with your real profile URL -->
-          <li><a href="#">LinkedIn<span class="sr-only"> (placeholder link)</span></a></li>
-          <li><a href="#">GitHub<span class="sr-only"> (placeholder link)</span></a></li>
-        </ul>
+        <!--
+          STATIC FORM NOTE:
+          This form is plain HTML only. Without JavaScript or a backend, it cannot
+          send messages by itself. To make it work, sign up for a form service such as
+          Formspree (formspree.io) or Netlify Forms, then replace the action URL below
+          with the endpoint they give you. The example below is a placeholder.
+        -->
+        <form class="contact-form" action="https://formspree.io/f/your-form-id" method="post">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+
       </div>
     </section>
 
   </main>
 
-  <!-- Footer -->
+  <!-- ============ 7. FOOTER ============ -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; 2026 Daksh Patidar. All rights reserved.</p>
-      <a href="#hero">Back to top</a>
+      <p>&copy; 2026 Daksh Patidar. Built with HTML and CSS.</p>
+      <a class="back-to-top" href="#home">Back to top</a>
     </div>
   </footer>
 
